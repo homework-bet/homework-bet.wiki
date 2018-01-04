@@ -3,7 +3,7 @@ Homework-Bet is a web app centered around the idea of students putting their mon
 
 ## Technologies used
 
-* MongoDB (mongoose)
+* MongoDB
 * Express
 * Angular
 * Node.js
@@ -40,7 +40,7 @@ Homework-Bet is a web app centered around the idea of students putting their mon
 | edit a user course form | GET | /users/:userId/courses/:courseId/edit |
 | view user courses | GET | /users/:userId/courses/:courseId |
 | view user transactions | GET | /users/:userId/transactions |
-| view pool | GET | /:poolId |
+| view pool | GET | /pools/:poolId |
 | view/confirm verifications | GET | /verifications | (admins only) |
 
 ## Backend Routes
