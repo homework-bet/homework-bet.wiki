@@ -98,9 +98,7 @@ This table tracks the courses and transactions associated with the pool.
 
 ### Transaction
 
-All money transactions will be stored in this table and the amount of money in a pool or user's account can be calculated by adding up all of the transactions.
-
-This might need a few more fields to track the course it is associated with and whether the transaction was voided for some reason.
+All money transactions will be stored in this table and the amount of money in a pool or user's account can be calculated by adding up all of the valid transactions that are associated with the user or pool.
 
 | field | type |
 | ----- | ---- |
