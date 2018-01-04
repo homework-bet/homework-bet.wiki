@@ -1,5 +1,5 @@
 ## Project Description
-Homework-Bet is a web app centered around the idea of students putting their money on the line to give financial motivation to do well in their courses. Students enter a class before the semester begins and pledge money into a betting pool. At the end of the semester, students that met the requirements (90+% on homework or final grade) will split the pool, potentially receiving more money back from students that did not meet the requirements.
+Homework-Bet is a web app centered around the idea of students putting their money on the line to give financial motivation to do well in their courses. Students enter a course before the semester begins and pledge money into a betting pool. At the end of the semester, students that met the requirements (90+% on homework or at least A- for final grade) will split the pool, potentially receiving more money back from students that did not meet the requirements.
 
 ## Technologies used
 
@@ -18,26 +18,28 @@ Homework-Bet is a web app centered around the idea of students putting their mon
 ## General Flow
 
 1. Student registers an account.
-1. Student adds a class, with start and end-dates. classes must have start dates at least n days away.
-1. Class is added to a bet-pool with other students that have classes in similar start/end dates (+/- n weeks).
+1. Student adds a course, with start and end-dates. courses must have start dates at least n days away.
+1. Course is added to a bet-pool with other students that have courses in similar start/end dates (+/- n weeks).
 1. Student is asked to provide scanned/photo verification of enrollment and start/end dates.
 1. Enrollment and dates are confirmed by a moderator.
-1. Once verification is complete and the class is started, money is moved from the student to the pool.
-1. Once the class is over, the student is asked to send scanned/photo verification that their class performance met the requirements within n weeks.
+1. Once verification is complete and the course is started, money is moved from the student to the pool.
+1. Once the course is over, the student is asked to send scanned/photo verification that their course performance met the requirements within n weeks.
 1. A moderator confirms that the verification meets the requirements and marks the course as complete.
-1. after n additional weeks, the pot is split amongst the students that are verified as meeting the requirements.
+1. After n additional weeks, the pot is split amongst the students that are verified as meeting the requirements.
 
 ## Pages
 
-* landing (/)
-* user registration (/register)
-* user login /login
-* view user profile /:user
-* add a class /:user/classes/new
-* view class /:user/classes/:classId
-* view transactions /:user/transactions
-* view pool /:poolId
-* view/confirm verifications /verifications (admins only)
+| page name | route | notes |
+| --------- | ----- | ----- |
+| landing   |   / |       |
+| user registration | /register |
+| user login | /login |
+| view user profile | /:user |
+| add a user course | /:user/courses/new |
+| view user courses | /:user/courses/:courseId |
+| view user transactions | /:user/transactions |
+| view pool | /:poolId |
+| view/confirm verifications | /verifications | (admins only) |
 
 ## Database Entities
 
@@ -48,10 +50,10 @@ Homework-Bet is a web app centered around the idea of students putting their mon
 * last_name
 * email
 * password
-* classes (many, not in users_table)
+* courses (many, not in users_table)
 * transactions (many, not in users_table)
 
-### Classes
+### Courses
 
 * id
 * name
@@ -67,7 +69,7 @@ Homework-Bet is a web app centered around the idea of students putting their mon
 
 ### Pools
 * id
-* class_id (many, not in pools_table)
+* course_id (many, not in pools_table)
 * transactions (many, not in pools_table)
 * start_date
 * end_date
@@ -82,7 +84,7 @@ Homework-Bet is a web app centered around the idea of students putting their mon
 
 ### Verifications
 * id
-* class_id
+* course_id
 * type (start or end)
 * photo (filename)
 * approved_by (user_id)
