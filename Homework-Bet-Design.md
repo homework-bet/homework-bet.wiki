@@ -27,19 +27,27 @@ Homework-Bet is a web app centered around the idea of students putting their mon
 1. A moderator confirms that the verification meets the requirements and marks the course as complete.
 1. After n additional weeks, the pot is split amongst the students that are verified as meeting the requirements.
 
-## Pages
+## User-Facing Pages and Routes
 
-| page name | route | notes |
-| --------- | ----- | ----- |
-| landing   |   / |       |
-| user registration | /register |
-| user login | /login |
-| view user profile | /:user |
-| add a user course | /:user/courses/new |
-| view user courses | /:user/courses/:courseId |
-| view user transactions | /:user/transactions |
-| view pool | /:poolId |
-| view/confirm verifications | /verifications | (admins only) |
+| name | route | notes |
+| ---- | ----- | ----- |
+| landing   | GET / |       |
+| new user registration form | GET /register |
+| user login form | GET /login |
+| view user profile | GET /users/:userId |
+| edit user profile form | GET /users/:userId/edit |
+| add a user course form | GET /users/:userId/courses/new |
+| edit a user course form | GET /users/:userId/courses/:courseId/edit |
+| view user courses | GET /users/:userId/courses/:courseId |
+| view user transactions | GET /users/:userId/transactions |
+| view pool | GET /:poolId |
+| view/confirm verifications | GET /verifications | (admins only) |
+
+## Backend Routes
+
+| name | route | notes |
+| ---- | ----- | ----- |
+| create user | CREATE /users | blah |
 
 ## Database Entities
 
