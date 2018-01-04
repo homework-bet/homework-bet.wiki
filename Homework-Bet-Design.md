@@ -1,14 +1,14 @@
-## summary
-homework-bet is a webapp centered around the idea of students putting their money on the line to give financial motivation to do their classwork.
+## Summary
+Homework-Bet is a web app centered around the idea of students putting their money on the line to give financial motivation to do their classwork.
 
-## general flow
+## General Flow
 
-1. student registers an account
-1. student adds a class, with start and end-dates. classes must have start dates at least 3 days away.
-1. class is added to a bet-pool with other students that have classes in similar start/end dates.
-1. student is asked to provide verification of enrollment and start/end dates.
-1. once verification is complete and the class is started, money is moved from the student to the pool.
-1. once the class is over, the student is asked to send verification including their name, the course name and their homework grade.
+1. Student registers an account.
+1. Student adds a class, with start and end-dates. classes must have start dates at least 3 days away.
+1. Class is added to a bet-pool with other students that have classes in similar start/end dates.
+1. Student is asked to provide verification of enrollment and start/end dates.
+1. Once verification is complete and the class is started, money is moved from the student to the pool.
+1. Once the class is over, the student is asked to send verification including their name, the course name and their homework grade.
 1. after 1 week of verification time, the pot is split amongst the students that met the requirements.
 
 ## pages
@@ -23,9 +23,9 @@ homework-bet is a webapp centered around the idea of students putting their mone
 * view transactions
 * pending_verifications (admins only)
 
-## database entities
+## Database Entities
 
-### users
+### Users
 
 * id
 * first_name
@@ -35,7 +35,7 @@ homework-bet is a webapp centered around the idea of students putting their mone
 * classes (many, not in users_table)
 * transactions (many, not in users_table)
 
-### classes
+### Classes
 
 * id
 * name
@@ -49,14 +49,14 @@ homework-bet is a webapp centered around the idea of students putting their mone
 * end_verification (verification_id)
 * paid_out (transaction_id)
 
-### pools
+### Pools
 * id
 * class_id (many, not in pools_table)
 * transactions (many, not in pools_table)
 * start_date
 * end_date
 
-### transaction
+### Transaction
 * id
 * user_id
 * amount
@@ -64,7 +64,7 @@ homework-bet is a webapp centered around the idea of students putting their mone
 * processed_dateTime
 * confirmation_number
 
-### verifications
+### Verifications
 * id
 * class_id
 * type (start or end)
