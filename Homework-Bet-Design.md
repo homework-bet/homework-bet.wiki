@@ -11,7 +11,7 @@ Homework-Bet is a web app centered around the idea of students putting their mon
 1. Once the class is over, the student is asked to send verification including their name, the course name and their homework grade.
 1. after 1 week of verification time, the pot is split amongst the students that met the requirements.
 
-## pages
+## Pages
 
 * landing
 * user registration
