@@ -44,11 +44,9 @@ homework-bet is a webapp centered around the idea of students putting their mone
 * school_name
 * start_date
 * end_date
-* start_verification
-* end_verification
-* start_verified (verification_id)
+* start_verification (verification_id)
 * paid_in (transaction_id)
-* end_verified (verification_id)
+* end_verification (verification_id)
 * paid_out (transaction_id)
 
 ### pools
