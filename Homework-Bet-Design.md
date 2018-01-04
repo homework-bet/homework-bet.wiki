@@ -60,8 +60,8 @@ Homework-Bet is a web app centered around the idea of students putting their mon
 | last_name | string |
 | email | string | 
 | password | string (hash) |
-| courses | not in users_table |
-| transactions | not in users_table |
+| courses | many, not in users_table |
+| transactions | many, not in users_table |
 
 ### Courses
 
@@ -84,8 +84,8 @@ Homework-Bet is a web app centered around the idea of students putting their mon
 | field | type |
 | ----- | ---- |
 | id | primary key |
-| course_id | not in pools_table |
-| transactions | not in pools_table |
+| course_id | many, not in pools_table |
+| transactions | many, not in pools_table |
 | start_date | dateTime |
 | end_date | dateTime |
 
