@@ -53,47 +53,60 @@ Homework-Bet is a web app centered around the idea of students putting their mon
 
 ### Users
 
-* id
-* first_name
-* last_name
-* email
-* password
-* courses (many, not in users_table)
-* transactions (many, not in users_table)
+| field | type |
+| ----- | ---- |
+| id | primary key |
+| first_name | string |
+| last_name | string |
+| email | string | 
+| password | string (hash) |
+| courses | not in users_table |
+| transactions | not in users_table |
 
 ### Courses
 
-* id
-* name
-* user_id
-* pool_id
-* school_name
-* start_date
-* end_date
-* start_verification (verification_id)
-* paid_in (transaction_id)
-* end_verification (verification_id)
-* paid_out (transaction_id)
+| field | type |
+| ----- | ---- |
+| id | primary key |
+| name | string |
+| user_id | foreign key |
+| pool_id | foreign key |
+| school_name | string |
+| start_date | dateTime |
+| end_date | dateTime | 
+| start_verification | foreign key (verifications) |
+| paid_in | foreign key (transactions) |
+| end_verification | foreigh key (verifications) |
+| paid_out | foreign key (transactions) |
 
 ### Pools
-* id
-* course_id (many, not in pools_table)
-* transactions (many, not in pools_table)
-* start_date
-* end_date
+
+| field | type |
+| ----- | ---- |
+| id | primary key |
+| course_id | not in pools_table |
+| transactions | not in pools_table |
+| start_date | dateTime |
+| end_date | dateTime |
 
 ### Transaction
-* id
-* user_id
-* amount
-* method (paypal, venmo, etc)
-* processed_dateTime
-* confirmation_number
+
+| field | type |
+| ----- | ---- |
+| id |  primary key |
+| user_id | foreign key |
+| amount | integer |
+| method | choice/enum (paypal, venmo, etc) |
+| processed_dateTime | dateTime |
+| confirmation_number | string | 
 
 ### Verifications
-* id
-* course_id
-* type (start or end)
-* photo (filename)
-* approved_by (user_id)
-* approval_dateTime
+
+| field | type |
+| ----- | ---- |
+| id | primary key |
+| course_id | foreign key (courses) |
+| type | choice/enum (start or end) |
+| photo (filename) | string |
+| approved_by (user_id) | foreign key (users) |
+| approval_dateTime | dateTime |
