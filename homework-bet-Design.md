@@ -1,5 +1,3 @@
-# homework-bet
-
 ## summary
 homework-bet is a webapp centered around the idea of students putting their money on the line to give financial motivation to do their classwork.
 
