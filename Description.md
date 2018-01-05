@@ -18,11 +18,11 @@ Homework-Bet is a web app centered around the idea of students putting their mon
 ## General Flow
 
 1. Student registers an account.
-1. Student adds a course, with start and end-dates. courses must have start dates at least n days away.
-1. Course is added to a bet-pool with other students that have courses in similar start/end dates (+/- n weeks).
+1. Student adds a course, with start and end-dates. Courses must have start dates at least one week away.
+1. Course is added to a bet-pool with other students that have courses in similar start/end dates (+/- 2 weeks).
 1. Student is asked to provide scanned/photo verification of enrollment and start/end dates.
 1. Enrollment and dates are confirmed by a moderator.
 1. Once verification is complete and the course is started, money is moved from the student to the pool.
-1. Once the course is over, the student is asked to send scanned/photo verification that their course performance met the requirements within n weeks.
+1. Once the course is over, the student is asked to send scanned/photo verification that their course performance met the requirements within 2 weeks.
 1. A moderator confirms that the verification meets the requirements and marks the course as complete.
-1. After n additional weeks, the pot is split amongst the students that are verified as meeting the requirements.
+1. After all students have had their chance to submit for verification, and all verifications are confirmed, the pot is split amongst the students that are verified as meeting the requirements.
