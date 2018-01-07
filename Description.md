@@ -1,5 +1,5 @@
 ## Project Summary
-HomeworkBet is a web app centered around the idea of students putting their money on the line to give financial motivation to do well in their courses. Students enter a course before the semester begins and pledge money into a betting pool. At the end of the semester, students who have met the requirements (90%+ for their homework grade or an A- or better for their  final grade) will split the pool, potentially receiving more money back than they paid in, from students who did not meet the requirements.
+HomeworkBet is a web app centered around the idea of students putting their money on the line to give financial motivation to do well in their courses. Students enter a course before the beginning of an academic term, and pledge money into a betting pool with a standard bet for each course. At the end of the term, students who have met the requirements (90%+ for their homework grade or an A- or better for their  final grade) will split the pool, potentially receiving more money back than they paid in from bets committed by students who did not meet the requirements.
 
 ## Technologies used
 
